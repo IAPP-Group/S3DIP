@@ -148,14 +148,6 @@ If you want to test the code on new data there are some pre-processing steps to 
 - Histogram
   If you want to generate a new histogram, you have to generate a random Rayleight matrix executing ```./pre_processing/speckleNoise.m``` with a size of 10000x10000 for example, and then computing the histogram as in ```hist_loss_no_broadcast.py``` specifyng the desired number of bins. This file provides an implementation of the differentiable histogram without using the tensors facilities of Pytorch as in ```hist_loss_broadcast.py```. This is done for speed reasoning. 
 
-# TODO
-
-- [ ] 🔄 Add bash script for reproducing the results
-- [x] 🔧 Add pre-processing scripts
-- [ ] 📂 Upload dataset files
-- [ ] 🚀 Improve execution efficiency
-- [ ] 📝 Update README with instructions
-
 
 # Citation
 
